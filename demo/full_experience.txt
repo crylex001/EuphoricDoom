@@ -1,0 +1,45 @@
+title
+wait 150
+press enter
+wait 25
+press enter
+wait 20
+press enter
+wait 25
+press enter
+wait 10
+goto 1192 -3448 400
+goto 1240 -3288 400
+goto 1256 -3128 400
+goto 1256 -2968 400
+goto 1256 -2808 400
+goto 1304 -2648 400
+goto 1464 -2536 400
+goto 1624 -2536 400
+goto 1784 -2536 400
+goto 1944 -2536 400
+goto 2104 -2616 400
+goto 2264 -2616 400
+goto 2424 -2616 400
+goto 2584 -2616 400
+goto 2744 -2712 400
+goto 2904 -2872 400
+goto 2904 -3032 400
+goto 2904 -3192 400
+goto 2904 -3352 400
+goto 2904 -3512 400
+goto 2968 -3672 400
+goto 2968 -3832 400
+goto 2968 -3992 400
+goto 2968 -4152 400
+goto 2968 -4312 400
+goto 2968 -4472 400
+goto 3000 -4632 400
+goto 2960 -4760 200 stop
+wait 25
+face 180
+use
+wait 260
+use
+wait 5
+wait 70
