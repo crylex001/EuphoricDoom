@@ -6,6 +6,8 @@ look-alike art: it reads an original **IWAD** (`doom1.wad`, `doom.wad`, `doom2.w
 the real maps, textures, sprites, palettes and sounds the way the 1993 renderer did. It also plays
 **Heretic** (see below).
 
+Note the freedoom wads aren't included, they're ove 25 Mb which exceeds Githubs uplad limit - they are freely available elsewhere.
+
 ## Run it
 
 ```sh
